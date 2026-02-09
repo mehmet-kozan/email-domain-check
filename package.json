@@ -58,7 +58,7 @@
 		"@types/node": "^24.10.1",
 		"@types/node-forge": "^1.3.14",
 		"@vitest/ui": "^4.0.14",
-		"cpy-cli": "^6.0.0",
+		"cpy-cli": "^7.0.0",
 		"dkim-key": "^2.0.0",
 		"dmarc-solution": "^1.2.5",
 		"parse-spf": "^1.0.1-1",
